@@ -1,0 +1,65 @@
+*{padding: 0px; margin: 0px; border: 0px;}
+
+body{
+    background-color: skyblue;
+}
+
+.c1{
+    background-color: pink;  
+    padding: 20px;
+    margin: 30px;  
+    text-align: center;
+}
+
+.c2{
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+    border: 7px;      /* MAQUETTACION DE BORDES*/
+    border-style: ridge;
+    border-color: red;
+    text-align: center;
+}
+.c3{
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+    border-style: inset;
+    border-color: red;
+    text-align: center;
+}
+
+.caja1-1{
+    background-color: antiquewhite;
+}
+.hijo{
+    background-color: aquamarine;
+    padding: 25px;
+}
+
+.padre{
+    background-color: blue;
+    padding: 25px;
+}
+
+.nieto{
+    background-color: pink;
+    padding: 25px;
+}
+.bisnieto{
+    background-color: chocolate;
+    padding: 25px;
+}
+.bis{
+    background-color: violet;
+    padding: 25px;
+}
+.bis-2{
+    background-color: yellow;
+    padding: 25px;
+}
+
+
+
+
+
